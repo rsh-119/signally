@@ -1,0 +1,46 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+*.db
+*.sqlite3
+
+# --- Node / Next.js ---
+node_modules/
+.next/
+out/
+build/
+dist/
+*.tsbuildinfo
+
+# --- Lockfiles (excluded to keep the repo/context lean) ---
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+poetry.lock
+
+# --- Redis / data dumps ---
+*.rdb
+postgres_data/
+redis_data/
+
+# --- Env / secrets ---
+.env
+.env.local
+.env.*.local
+
+# --- Editors / OS ---
+.vscode/
+.idea/
+.DS_Store
+*.log
+
+# --- Local Claude Code / skill tooling (not part of the product) ---
+.claude/
+.agents/
+.impeccable/
+skills-lock.json

@@ -1,0 +1,18 @@
+# Keep Claude's context window focused on source, not generated/vendored bulk.
+node_modules/
+.venv/
+venv/
+.next/
+out/
+build/
+dist/
+*.db
+*.sqlite3
+*.rdb
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+poetry.lock
+*.log
+postgres_data/
+redis_data/
