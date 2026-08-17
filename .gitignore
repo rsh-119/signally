@@ -44,3 +44,4 @@ redis_data/
 .agents/
 .impeccable/
 skills-lock.json
+CLAUDE.md
